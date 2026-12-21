@@ -17,7 +17,7 @@ HelloKarte 是一个 macOS 窗口切换工具：指针碰到屏幕顶边停留�
 
 ## 系统要求
 
-- Apple Silicon（M1 / M2 / M3 / M4 及更新芯片）Mac
+- Apple Silicon（M1 / M2 / M3 / M4 及更新芯片）或 Intel Mac
 - macOS 14 Sonoma 或更高版本
 - 需要授予「辅助功能」与「屏幕录制」两项权限
 
@@ -48,12 +48,15 @@ HelloKarte 不联网，所有窗口信息只在本机处理，不收集、不上
 
 ## 已知限制
 
-- 当前仅提供 Apple Silicon 版本，不支持 Intel Mac
 - 未做 Apple 开发者公证，首次打开需按上面的步骤手动放行
 - 仅显示当前屏幕、当前 Space 的窗口
 - 应用处于早期版本，欢迎反馈问题
 
 ## 更新记录
+
+### v0.1.2（2026-12-21）
+
+- 新增支持 Intel Mac：提供 Apple Silicon 与 Intel 通用二进制版本
 
 ### v0.1.1（2026-12-21）
 
