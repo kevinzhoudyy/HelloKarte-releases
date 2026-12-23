@@ -15,6 +15,21 @@ HelloKarte 是一个 macOS 窗口切换工具：指针碰到屏幕顶边停留�
 | 最新版直接下载 | [HelloKarte.zip](https://github.com/kevinzhoudyy/HelloKarte-releases/releases/latest/download/HelloKarte.zip) |
 | 全部版本 | [Releases](https://github.com/kevinzhoudyy/HelloKarte-releases/releases) |
 
+## 购买与授权
+
+HelloKarte 提供 **14 天全功能免费试用**。试用结束后可在爱发电购买授权，付款后自动发放授权码：
+
+| 方案 | 价格 | 说明 |
+| --- | --- | --- |
+| 早鸟买断 | ¥68（限量 20 份） | 一次付费、永久使用、终身免费更新；售完恢复 ¥98 |
+| 终身买断 | ¥98 | 一次付费、永久使用、终身免费更新 |
+| 年费授权 | ¥48 / 年 | 自签发日起 1 年有效，含全部更新 |
+
+- 购买地址：[爱发电 · HelloKarte](https://ifdian.net/a/hellokarte)
+- 激活方式：面板右上角齿轮 → 偏好设置 →「授权」→ 粘贴授权码 → 点「激活」
+- 每份许可可在本人名下最多 2 台 Mac 激活；重装系统不占名额
+- 购买后 14 天内可申请全额退款；授权条款见 [LICENSE](LICENSE)
+
 ## 系统要求
 
 - Apple Silicon（M1 / M2 / M3 / M4 及更新芯片）或 Intel Mac
@@ -81,4 +96,4 @@ HelloKarte 不联网，所有窗口信息只在本机处理，不收集、不上
 
 ## 许可
 
-见 [LICENSE](LICENSE)：免费下载和安装使用，禁止商业用途、修改和再分发。
+HelloKarte 为付费软件，提供 14 天全功能试用；购买后获得授权码并享有 [LICENSE](LICENSE) 中的相应授权与更新权益。未经授权不得转售、共享或公开分发授权码，不得反编译、修改或重新打包本软件。
